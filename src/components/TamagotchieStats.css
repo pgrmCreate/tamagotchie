@@ -1,0 +1,9 @@
+.stats-container {
+    max-width: 60vw;
+}
+
+.stats-fixed {
+    position: fixed;
+    right: 15px;
+    top: 20px;
+}
